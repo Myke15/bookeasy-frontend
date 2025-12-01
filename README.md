@@ -17,17 +17,12 @@ A modern Vue.js application for managing appointments and bookings with calendar
 
 ## Setup Steps
 
-1. **Unzip & Go to Project location**
-   ```bash
-   cd bookeasy
-   ```
-
-2. **Install dependencies**
+1. **Install dependencies**
    ```bash
    npm install
    ```
 
-3. **Configure environment variables**
+2. **Configure environment variables**
    
    Copy `.env.example` to `.env` and update the following variables:
    
@@ -39,12 +34,12 @@ A modern Vue.js application for managing appointments and bookings with calendar
    VITE_APP_TOKEN=your-backend-api-token  # Must match backend API_TOKEN
    ```
 
-4. **Start development server**
+3. **Start development server**
    ```bash
    npm run dev
    ```
 
-5. **Access the application**
+4. **Access the application**
    
    Open [http://localhost:5173](http://localhost:5173) in your browser
 
