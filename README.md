@@ -29,7 +29,7 @@ A modern Vue.js application for managing appointments and bookings with calendar
    ```env
    # API Configuration
    VITE_API_BASE_URL=/api/v1
-   VITE_API_TARGET=http://localhost:8000  # URL from 'php artisan serve' command
+   VITE_API_TARGET=http://127.0.0.1:8000  # URL from 'php artisan serve' command
    VITE_API_TIMEOUT=10000
    VITE_APP_TOKEN=your-backend-api-token  # Must match backend API_TOKEN
    ```
@@ -110,7 +110,7 @@ bookeasy/
 | Variable | Description | Default | Required |
 |----------|-------------|---------|----------|
 | `VITE_API_BASE_URL` | Base URL for API endpoints | `/api/v1` | Yes |
-| `VITE_API_TARGET` | Backend API server URL | `http://localhost:8000` | Yes |
+| `VITE_API_TARGET` | Backend API server URL | `http://127.0.0.1:8000` | Yes |
 | `VITE_API_TIMEOUT` | API request timeout (ms) | `10000` | No |
 | `VITE_APP_TOKEN` | Application authentication token | - | Yes |
 
